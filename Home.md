@@ -1,10 +1,24 @@
-# My Wiki
+# Wiki
 
-@zhwei
+[@zhwei](/zhwei)
 - - -
 
-+ [乱笔记](./Notes.md)
+Front
+- - -
 
-#### 工具
++ [CSS](./CSS)
 
-+ [Tmux备忘](./tmux.md)
+Note
+- - -
+
+
++ [乱笔记](./Notes)
++ [Tmux备忘](./Tmux)
+
+- - -
+
+Joy
+- - -
+
++ [Music](./Music)
+
