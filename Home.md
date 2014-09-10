@@ -9,9 +9,10 @@
 
 **Note**
 
-+ [乱笔记](./Notes)
-+ [Tmux备忘](./Tmux)
-+ [Parser](./Parser)
++ [乱笔记](./notes/Notes)
++ [Tmux备忘](./notes/Tmux)
++ [Parser](./notes/Parser)
++ [MongoDB](./notes/Mongo)
 
 
 **Joy**
